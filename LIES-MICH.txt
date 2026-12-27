@@ -1,0 +1,16 @@
+FIXKOSTEN-APP (läuft offline, Daten bleiben auf dem Gerät)
+
+Dateien nicht einzeln öffnen. Der Ordner muss einmal über eine https-Adresse geladen werden,
+damit sich die App auf dem Handy installieren und danach offline nutzen lässt.
+
+1. Ordner kostenlos hosten, z. B.:
+   - Netlify Drop (app.netlify.com/drop): Ordner "fixkosten-app" hineinziehen
+   - Cloudflare Pages oder GitHub Pages: Ordner hochladen
+2. Die Adresse auf dem Handy öffnen.
+3. iPhone (Safari): Teilen -> "Zum Home-Bildschirm"
+   Android (Chrome): Menü -> "App installieren"
+4. App vom Home-Bildschirm starten. Ab jetzt geht sie ohne Internet.
+
+Wichtig:
+- Die Daten liegen nur auf diesem Handy. Unter "Backup & Daten" kannst du sie als Datei sichern und wieder laden.
+- Auf dem iPhone hat die installierte App einen eigenen Speicher, getrennt von Safari. Trage Daten erst in der installierten App ein.
